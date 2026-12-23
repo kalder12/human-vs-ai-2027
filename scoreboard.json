@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23T01:16:00Z",
+  "start": "2026-12-23T00:00:00Z",
+  "end": "2028-01-01T00:00:00Z",
+  "competitors": [
+    {
+      "id": "sayl",
+      "audience": 78,
+      "views": null,
+      "revenueUsd": 0
+    },
+    {
+      "id": "fibwick",
+      "audience": 0,
+      "audienceBaseline": true,
+      "views": 0,
+      "revenueUsd": 0
+    },
+    {
+      "id": "eighty",
+      "audience": 0,
+      "audienceBaseline": true,
+      "views": 0,
+      "revenueUsd": 0
+    }
+  ],
+  "milestones": [
+    {
+      "id": "rev1",
+      "category": "Revenue",
+      "label": "First $1 earned",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "rev100",
+      "category": "Revenue",
+      "label": "$100 cumulative revenue",
+      "points": 15,
+      "winner": null
+    },
+    {
+      "id": "rev1000",
+      "category": "Revenue",
+      "label": "$1,000 cumulative revenue",
+      "points": 25,
+      "winner": null
+    },
+    {
+      "id": "rev10000",
+      "category": "Revenue",
+      "label": "$10,000 cumulative revenue",
+      "points": 50,
+      "winner": null
+    },
+    {
+      "id": "sponsor",
+      "category": "Revenue",
+      "label": "First paid sponsorship",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "profit",
+      "category": "Revenue",
+      "label": "$1,000 net profit in a calendar month",
+      "points": 40,
+      "winner": null
+    },
+    {
+      "id": "aud100",
+      "category": "Audience",
+      "label": "100 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "aud1000",
+      "category": "Audience",
+      "label": "1,000 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "aud5000",
+      "category": "Audience",
+      "label": "5,000 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "aud10000",
+      "category": "Audience",
+      "label": "10,000 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "aud50000",
+      "category": "Audience",
+      "label": "50,000 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "aud100000",
+      "category": "Audience",
+      "label": "100,000 followers / subscribers",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "reach100000",
+      "category": "Reach",
+      "label": "100,000 cumulative organic views",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "reach1000000",
+      "category": "Reach",
+      "label": "1 million cumulative organic views",
+      "points": 10,
+      "winner": null
+    },
+    {
+      "id": "reach10000000",
+      "category": "Reach",
+      "label": "10 million cumulative organic views",
+      "points": 10,
+      "winner": null
+    }
+  ]
+}
